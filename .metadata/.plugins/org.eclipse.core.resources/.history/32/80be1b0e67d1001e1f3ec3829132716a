@@ -1,0 +1,16 @@
+package StringBuffer;
+
+public class StringBuffercapacity {
+
+	public static void main(String[] args) {
+		StringBuffer sb = new StringBuffer("Prasad");
+		System.out.println(sb);
+
+		int a = sb.capacity();
+		System.out.println(a);
+		sb=sb.append(" Chinchkar I have done B.Tech CSE");
+		System.out.println(sb);
+		int b = sb.capacity();
+		System.out.println(b);
+	}
+}

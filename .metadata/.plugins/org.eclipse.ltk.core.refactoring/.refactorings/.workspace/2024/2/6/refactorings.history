@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;MultiThreding&apos; to &apos;MultiThreading&apos;&#x0D;&#x0A;- Original element: &apos;MultiThreding&apos;&#x0D;&#x0A;- Renamed element: &apos;MultiThreding&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;MultiThreding&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=MultiThreding" name="MultiThreading" references="true" stamp="1707460900187" version="1.0"/>
+</session>

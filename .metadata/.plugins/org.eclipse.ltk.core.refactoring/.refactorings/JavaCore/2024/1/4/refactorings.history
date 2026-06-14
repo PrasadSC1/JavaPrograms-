@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename method &apos;coreJava.BinomialCoeficient.coe(...)&apos; to &apos;fact&apos;&#x0D;&#x0A;- Original project: &apos;JavaCore&apos;&#x0D;&#x0A;- Original element: &apos;coreJava.BinomialCoeficient.coe(...)&apos;&#x0D;&#x0A;- Renamed element: &apos;coreJava.BinomialCoeficient.fact(...)&apos;&#x0D;&#x0A;- Update references to refactored element" delegate="false" deprecate="false" description="Rename method &apos;coe&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.method" input="/&lt;coreJava{BinomialCoeficient.java[BinomialCoeficient~coe~I~I" name="fact" references="true" stamp="1706108652458" version="1.0"/>
+</session>

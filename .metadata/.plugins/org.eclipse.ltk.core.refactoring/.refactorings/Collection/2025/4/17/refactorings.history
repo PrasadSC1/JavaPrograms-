@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;prachi&apos; in &apos;listCollection.MyClass2.addMyNode(...)&apos; to &apos;node&apos;&#x0D;&#x0A;- Original project: &apos;Collection&apos;&#x0D;&#x0A;- Original element: &apos;listCollection.MyClass2.addMyNode(int).prachi&apos;&#x0D;&#x0A;- Renamed element: &apos;prachi&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;prachi&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;listCollection{MyTreeSet.java[MyClass2~addMyNode~I@prachi!265!284!271!276!QNode2;!0!false" name="node" references="true" stamp="1745666561359" version="1.0"/>
+</session>
